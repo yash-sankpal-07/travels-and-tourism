@@ -1,0 +1,142 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f8fc;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #087e8b;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+
+nav {
+    display: flex;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffbd00;
+}
+
+/* Page Banner */
+.page-banner {
+    background-color: #e0f3f3;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.page-banner h1 {
+    color: #07818b;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #07818b;
+    font-size: 12px;
+}
+
+/* Gallery Section */
+section {
+    padding: 29px 3%;
+    background-color: #f5f8fc;
+    min-height: 380px;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Gallery Images */
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Image Hover Effect */
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* Footer */
+footer {
+    background-color: #064354;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+
+    section {
+        padding: 20px 5%;
+    }
+}
